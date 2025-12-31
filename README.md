@@ -18,6 +18,7 @@ Features
 - Timestamp for trace results.
 - Press Enter or click TRACE to run the search.
 - Simple hacker-style GUI with green text on black background.
+<img width="594" height="478" alt="fggfg" src="https://github.com/user-attachments/assets/ebfbc73b-76d6-4cba-b3ea-d06a0bc7040b" />
 
 Installation
 ------------
